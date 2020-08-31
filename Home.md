@@ -1,0 +1,3 @@
+Welcome to the LearnWebhookTest wiki!
+
+This is just for test purposes and exercises
